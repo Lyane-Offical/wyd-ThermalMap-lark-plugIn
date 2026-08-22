@@ -1,0 +1,125 @@
+.main {
+    display: flex;
+    box-sizing: border-box;
+    min-height: 100vh;
+}
+
+.main-config {
+    border-top: var(--divider) 0.5px solid;
+}
+
+.content {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+}
+
+.config-panel {
+    width: 340px;
+    flex: none;
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+    flex-direction: column;
+    border-left: var(--divider) 0.5px solid;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.form {
+    flex-grow: 1;
+}
+
+.btn {
+    align-self: flex-end;
+    min-width: 80px;
+}
+
+.label-switch {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* ---- 筛选构建器 ---- */
+
+.filter-builder {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.filter-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 2px;
+}
+
+.filter-conjunction-label {
+    font-size: 13px;
+    color: var(--semi-color-text-1);
+}
+
+.filter-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.filter-remove {
+    flex: none;
+    color: var(--semi-color-danger, #f54a45);
+}
+
+.checkbox-value {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    height: 24px;
+    font-size: 13px;
+    color: var(--semi-color-text-1);
+}
+
+/* ---- 地图视图 ---- */
+
+.map-placeholder {
+    font-family: PingFang SC;
+    font-size: 22px;
+    color: var(--semi-color-text-2, rgba(31, 35, 41, 0.45));
+}
+
+.map-wrap {
+    width: 100%;
+    height: calc(100vh - 30px);
+    display: flex;
+    flex-direction: column;
+    padding: 0 16px;
+    box-sizing: border-box;
+}
+
+.map-title {
+    font-family: PingFang SC;
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.map-title-config {
+    font-size: 15px;
+    font-weight: normal;
+}
+
+.map-container {
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+}
+
+.map-container-config {
+    height: 100%;
+}
